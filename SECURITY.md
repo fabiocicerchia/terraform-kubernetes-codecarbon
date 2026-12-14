@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-kubernetes-codecarbon` receives security fixes.
+Only the latest release of `terraform-kubernetes-codecarbon` receives security fixes.
 
 ## Reporting a vulnerability
 
